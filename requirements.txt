@@ -115,7 +115,7 @@ protobuf==5.29.6
 protoc-gen-openapiv2==0.0.1
 pure-eval==0.2.3
 py==1.11.0
-pyarrow==20.0.0
+pyarrow==23.0.1
 pyasn1==0.6.2
 pyasn1-modules==0.4.2
 pycparser==2.22
